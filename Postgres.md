@@ -1,5 +1,3 @@
-# Knowledge Base: Postgres
-
 ## Physical Model
 
 The following tables are defined for the primary storage of all the knowledge based resources. Note that these tables are *never* programatically accessed directly, all interactions being made through views. This enables us to reorganized the physical model as needed down the road (e.g. for performance).
