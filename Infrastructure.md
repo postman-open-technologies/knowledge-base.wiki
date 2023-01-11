@@ -1,6 +1,6 @@
 The knowledge base is hosted in the Postman AWS Labs cloud and supported by a variety of technologies and tools. 
 
-The core content is stored as files in a master S3 bucket, which are then be loaded in databases, search engines, and other tools for processing and analysis. Postgres is currently our primary database, where we are taking advantage of the JSON data type support and querying features. 
+The core content is stored as files in a master S3 bucket, which are then be loaded in databases, search engines, and other tools for processing and analysis. [PostgreSQL](Postgres) is currently our primary database, where we are taking advantage of the JSON data type support and querying features. 
 
 Candidate technologies on our roadmap for strengthening the capabilities and performance include [Neo4J](https://neo4j.com/) (graph/JSON data), [Apache Solr](https://solr.apache.org/) (indexing/search), [OpenLink Virtuoso](https://vos.openlinksw.com/owiki/wiki/VOS) and/or [Apache Jena](https://jena.apache.org/) (RDF).
 
