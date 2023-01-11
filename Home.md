@@ -1,1 +1,3 @@
-Welcome to the knowledge-base wiki!
+The purpose of this project is to deploy infrastructure, tools, and APIs to store and explore knowledge surrounding various API-related resources, including but not limited to JSON Schemas, API specifications, APIs extensions, and reusable components.
+
+This is currently a research project in its infancy. User-friendliness and enterprise robustness is not the priority, and users are expected to bring their own tools, creativity, skills, and roll up their sleeves to drive the R&D processes. As the environments evolve and we gain a better understanding of the needs and capabilities, higher-level APIs will be designed and implemented to provide access to a broader audience, and potentially become accessible publicly through the Postman platform or APIs.
