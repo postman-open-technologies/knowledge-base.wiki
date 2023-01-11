@@ -28,38 +28,22 @@ kb/ --> the knowlegde base file system root
 
 Each object in the repository lives in a dedicated directory holding all the knowledge about the resource:
 
-- The original data files is stored in the _files director and documented in the object metadata
-- A clean serialization of the data for analysis and indexing is stored in data.json 
-- The object repository metadata properties are stored in a meta.json file
+- The original data files is stored in the `_files` directory and documented in the object metadata
+- A clean serialization of the data for analysis and indexing is stored in `data.json` 
+- The object repository metadata properties are stored in a `meta.json` file
 - Additional metadata files can exists, ending with a meta.json extensions
-  - ingest.meta.json: Metadata captured by the harvesters or during ingestion
+  - `ingest.meta.json`: Metadata captured by the harvesters or during ingestion
 - Sub-directories can created by generic and specialized tools for various purposes. 
   - Directories starting with an underscore _ are reserved for the management of the repository
-  - Adding a directory must be discussed and approved by repository adminintrator
-- For JSON/YAML files, outputs of spectral reports can be stored is files names:
-  - spectral.<rule-set-identifier-and-version>.json: Output from the Spectral CLI tool for a specific ruleset
+  - Adding a directory must be discussed and approved by repository administrator
+- For JSON/YAML files, outputs of spectral reports can be generated in files named as:
+  - `spectral.<rule-set-identifier-and-version>.json`: Output from the Spectral CLI tool for a specific ruleset
 
-These file can then be directly analyze, indexed in various databases and search engines. The above is expected to grow as tools create new content around these resources. 
+These file can then be directly analyzed, or loaded/indexed in various databases and search engines. The above is expected to grow as tools create new content around these resources. 
 
-If a new version of an object is ingested, the previous knowledge and files are saved in the _version directory (not yet implemented)
+If a new version of an object is ingested, the previous knowledge and files are saved in the `_version` directory (not yet implemented)
 
-## Ingestion and Indexing
-
-Python based ingestion and processing scripts are orchestrated to pull/push content from S3 as needed, parse the incoming files to determine if they are valid, transfer to the repository in a dedicated directory, validate, and index.
-
-For OAS, the following is currently being performed:
-
-- ingestion script: parses all .json and .yaml files in the ingestion collection directory, detects based on content if it looks like a Swagger or OpenAPI specification, and if the case transfers in dedicated directory in the repository. The script only processed files that have been changed.
-- validation script: opens all data.json files in the repository, detects the OAS version, and runs schema validation. Creates a oas.validation.json file holding errors or empty if the file is valid. The isValid property is set in the meta.json file. The script only processed files that have been changed.
-- SQL indexing: loads the content of all resources in the repository into a PostgreSQL database table. The data and meta files are stored in JSON files so can be queried accordingly in the database other front-ending APIs (e.g. PostgREST, Hasura)
-
-## Metadata Requirements
-
-- File stored in the repository should always be accompanied by a sister file providing metadata about the resource(s).
-- The metadata file must have the same name as the base file with a .meta.json or .meta.yaml extension. For example, if you have a file = called foo.json, you would store additional information about the file in foo.meta.json 
-- The metadata file schema is under development and expected to align on the FAIR digital objects requirements
-
-Example of meta.json file (2023-01-11)
+Example of `meta.json` file (2023-01-11)
 
 ```
 {
@@ -84,6 +68,19 @@ Example of meta.json file (2023-01-11)
 }
 ```
 
+## Ingestion and Indexing
 
+Python based ingestion and processing scripts are orchestrated to pull/push content from S3 as needed, parse the incoming files to determine if they are valid, transfer to the repository in a dedicated directory, validate, and index.
+
+For OAS, the following is currently being performed:
+
+- ingestion script: parses all `.json` and `.yaml` files in the ingestion collection directory, inspects the content to determine of a `swagger` or `openapi` specification, and transfers to a dedicated directory in the repository. The script only processed files that have been changed.
+- validation script: opens all updated `data.json` files in the repository, detects the OAS version, and runs schema validation. Creates a `oas.validation.json` file holding errors if the file is invalid. The `isValid` property is set in the `meta.json` file accordingly. The script only processed files that have been changed.
+- SQL indexing: loads the content of all resources in the repository into our [Postgre](Postgres) database tables. The data and meta files are stored in JSON fields so can be queried accordingly in the database and front-ending APIs
+
+### Ingestion Metadata
+
+- Files harvested for the repository can be accompanied by a sister file providing metadata about the resource (provenance, timestamps, and other characteristics)
+- The metadata file must have the same name as the base file with a `.meta.json` or `.meta.yaml` extension. For example, if you have a file called `foo.json`, you would store additional information about the file in `foo.meta.json` 
 
 
