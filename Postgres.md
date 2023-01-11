@@ -4,7 +4,7 @@ The following tables are defined for the primary storage of all the knowledge ba
 
 ```mermaid
 graph TD;
-    tbl_resource-->tbl_resource_info;
+    tbl_resource-->tbl_resource_attachment;
 ```
 
 ### tbl\_resource
@@ -34,6 +34,20 @@ This table is used add *attachments* to a resource, typically JSON files holding
 
 - oas.validation: Output from the OAS schema validation (only when errors are reported)
 - ingest.meta: extra metadata captured by the resource harvesting agent (can vary depending on the collection or harvester)
+
+<details>
+<summary>View definition</summary>
+
+```
+create table if not exists tbl_resource_attachment(
+uri varchar,
+attachment_type varchar,
+json_data jsonb,
+json_data_size bigint,
+updated timestamp
+)
+```
+</details>
 
 
 ## OAS Views
