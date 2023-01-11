@@ -76,7 +76,7 @@ For OAS, the following is currently being performed:
 
 - ingestion script: parses all `.json` and `.yaml` files in the ingestion collection directory, inspects the content to determine of a `swagger` or `openapi` specification, and transfers to a dedicated directory in the repository. The script only processed files that have been changed.
 - validation script: opens all updated `data.json` files in the repository, detects the OAS version, and runs schema validation. Creates a `oas.validation.json` file holding errors if the file is invalid. The `isValid` property is set in the `meta.json` file accordingly. The script only processed files that have been changed.
-- SQL indexing: loads the content of all resources in the repository into our [Postgre](Postgres) database tables. The data and meta files are stored in JSON fields so can be queried accordingly in the database and front-ending APIs
+- SQL indexing: loads the content of all resources in the repository into our [PostgreSQL](Postgres) database tables. The data and meta files are stored in JSON fields so can be queried accordingly in the database and front-ending APIs
 
 ### Ingestion Metadata
 
