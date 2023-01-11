@@ -1,5 +1,3 @@
-# Knowledge Base: Harvesting
-
 Content from the knowledge base is being collected from various sources and stored in AWS S3 buckets for ingestion into the knowledge base [file system](file_system.md). Each 
 
 ## Kin
