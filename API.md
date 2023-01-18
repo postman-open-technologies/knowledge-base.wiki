@@ -1,0 +1,3 @@
+The Knowledge Base API lets you access the information that is available on the database. See [Postgres](Postgres) for more information on how information is structured and stored.
+
+You can use the API to obtain information about any element present in an API definition. You can also use the API to interrogate the system and obtain answers. A list of the questions that we're currently working on is available at the [Knowledge Base repo](https://github.com/postman-open-technologies/knowledge-base/blob/main/README.md).
