@@ -8,8 +8,8 @@ The following attributes are currently available to filter or classify OpenAPI r
 - class: available in the Postgres resource view and the metadata and can be used to distinguish between OpenAPI2 and OpenAPI3 resources
 - collection: the harvester used to collect this resource. Current options are 'kin' and 'postman_apis'
 - validity: a true/false boolean attribute that can be found in the resource metadata (`isValid`)
-- version: available the JSON metadata under the 
 - size: expressed in bytes and available in the Postgres resource view and the metadata
+- version: available the JSON metadata under the 
 
 Custom search criteria can naturally be expressed directly in Postgres queries, an many of our research questions can technically be used as a classifier. But not all options can realistically be exposed as API parameters.
 
