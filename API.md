@@ -40,6 +40,29 @@ This interview happened on January 30, 2023. These are the notes:
 - He mentions that he would research and find what other people are doing. He would search for APIs that are similar to the one he's reviewing or designing.
 - In his opinion, having a knowledge base would help him justify the reasons for his choice because it would help him provide valid references.
 
+#### Researcher
+
+This interview happened on January 31, 2023. These are the notes:
+
+- He produces statistics related to large amounts of API-related data, e.g., "how many APIs are using certain OpenAPI elements."
+- He looks for answers to questions related to API Design and common practices.
+- He tries to find similarities between API Designs.
+- He looks at particular API definitions that look interesting, so he can enrich the statistics that he's producing.
+- He wants to understand how particular APIs follow certain API Designs.
+- Sometimes, he looks at individual OpenAPI definition documents.
+- Overall, it's good to have *overviews* of OpenAPI definitions.
+- In particular, he would like to retrieve particular elements of several or a single OpenAPI document.
+- He would use spreadsheets, e.g., Excel, Google Sheets, or Airtable, to retrieve and render the data from the Knowledge Base.
+- He would d3js to render the data. Observable could be a possible service to render the data.
+- He would retrieve the data with Postman and create a visualization to show the results.
+- If nothing else, he would use HTML + JavaScript to render the data.
+- He might do some post-processing to massage the data.
+- The presentation of results could be presented on existing Websites with a fair amount of traffic.
+- He would like to be able to *replay* certain queries, so he could understand how the answers evolve over time.
+- He wants to be able to understand the "trust level" of the answers being retrieved from the Knowledge Base.
+- He expects to be doing many different queries in the beginning and less over time as the number of reports evolves.
+- In the future, having a UI on top of the API would be a good idea.
+
 ### User Personas
 
 This is a list of the Knowledge Base API personas. The goal of this list is to provide information on how to design the API, so it fulfills the use cases that users care about. By better understanding who the API potential users are, you'll be able to design the API around their specific use cases. The individual personas are built from an API-centric perspective and are to be refined by taking into account more accurate information retrieved from user interviews.
