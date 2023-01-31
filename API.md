@@ -53,9 +53,9 @@ This interview happened on January 31, 2023. These are the notes:
 - Overall, it's good to have *overviews* of OpenAPI definitions.
 - In particular, he would like to retrieve particular elements of several or a single OpenAPI document.
 - He would use spreadsheets, e.g., Excel, Google Sheets, or Airtable, to retrieve and render the data from the Knowledge Base.
-- He would d3js to render the data. Observable could be a possible service to render the data.
+- He would use d3js to render the data. Observable could be a possible service to render the data.
 - He would retrieve the data with Postman and create a visualization to show the results.
-- If nothing else, he would use HTML + JavaScript to render the data.
+- If nothing else is available, he would use HTML + JavaScript to render the data.
 - He might do some post-processing to massage the data.
 - The presentation of results could be presented on existing Websites with a fair amount of traffic.
 - He would like to be able to *replay* certain queries, so he could understand how the answers evolve over time.
