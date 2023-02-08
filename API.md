@@ -116,3 +116,29 @@ All pictures and names have been generated, and **do not represent** real people
 
 - Validate API Design solutions with potential users and stakeholders.
 - Identify API Design industry best practices.
+
+#### API Designer
+
+![image](https://user-images.githubusercontent.com/56472/217585401-6146f3a2-e7cc-4bab-b264-4ce646bc7e24.png)
+
+- **Persona name**: Steven Kelly
+- **Persona role**: Technical Product Manager
+- **Archetype**: Builder
+
+##### Jobs to be done
+
+- Define API specifications based on feature requests.
+- Generate API mocks to be used for testing use cases with customers.
+
+##### Tools and services used
+
+- Aha
+- Jira
+- Slack
+- Confluence
+- Zoom
+
+##### Challenges
+
+- Validate API Design solutions with potential users and stakeholders.
+- Decide what API standards and common practices to support in their product.
