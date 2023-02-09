@@ -60,6 +60,19 @@ This is a summary of the interview:
 - The list of used tools include Mixpanel, Segment, and Google Sheets. The goal is to be able to query and analyze data.
 - The ability to ask direct open questions is interesting. However, knowing what questions other people are asking is also relevant.
 
+#### Software Architect, on February 8, 2023
+
+This is a summary of the interview:
+
+- The Architect's work involves migrating APIs between infrastructure technologies, standards, and organizations.
+- Being able to reuse APIs is an important challenge.
+- Understanding where there is an overlap of features or duplication of APIs is a need.
+- There's a big challenge in understanding the context behind the creation of each API.
+- Things like patterns and security-related features would be interesting things to know more about.
+- The list of tools used includes Postman and ABACUS.
+- The Knowledge Base could provide information to help create learning material.
+- Having information about API usage would be interesting. Knowing what APIs are "successful" would be helpful.
+
 ### User Personas
 
 This is a list of the Knowledge Base API personas. The goal of this list is to provide information on how to design the API, so it fulfills the use cases that users care about. By better understanding who the API potential users are, you'll be able to design the API around their specific use cases. The individual personas are built from an API-centric perspective and are to be refined by taking into account more accurate information retrieved from user interviews.
@@ -117,7 +130,7 @@ All pictures and names have been generated, and **do not represent** real people
 - Validate API Design solutions with potential users and stakeholders.
 - Identify API Design industry best practices.
 
-#### API Designer
+#### Product Manager
 
 ![image](https://user-images.githubusercontent.com/56472/217585401-6146f3a2-e7cc-4bab-b264-4ce646bc7e24.png)
 
