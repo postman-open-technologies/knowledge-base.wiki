@@ -162,7 +162,7 @@ All pictures and names have been generated, and **do not represent** real people
 
 - **Persona name**: Thelma Sorenson
 - **Persona role**: Software Architect
-- **Archetype**: Builder
+- **Archetype**: Builder and Explainer
 
 ##### Jobs to be done
 
