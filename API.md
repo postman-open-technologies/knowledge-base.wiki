@@ -155,3 +155,29 @@ All pictures and names have been generated, and **do not represent** real people
 
 - Validate API Design solutions with potential users and stakeholders.
 - Decide what API standards and common practices to support in their product.
+
+#### Technical Architect
+
+![image](https://user-images.githubusercontent.com/56472/217768148-29e105fa-f81c-41a0-a228-aa18804e7a86.png)
+
+- **Persona name**: Thelma Sorenson
+- **Persona role**: Software Architect
+- **Archetype**: Builder
+
+##### Jobs to be done
+
+- Migrate APIs between infrastructure technologies.
+- Define how new APIs are built and deployed.
+
+##### Tools and services used
+
+- Postman
+- ABACUS
+- Slack
+- Confluence
+- Zoom
+
+##### Challenges
+
+- Reuse existing APIs.
+- Understand the context behind the creation of an API.
