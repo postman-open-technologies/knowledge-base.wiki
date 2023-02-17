@@ -89,8 +89,12 @@ All pictures and names have been generated, and **do not represent** real people
 
 ##### Jobs to be done
 
-- Analyze and interpret patterns and trends from existing technical data.
-- Obtain summarized results from technical data to deliver in presentations.
+- Produce statistics related to large amounts of API-related data.
+- Find answers to questions related to API Design and standard practices.
+- Find similarities between API Designs.
+- Enrich statistics by looking at particular API definitions.
+- Retrieve particular elements of several or a single OpenAPI document.
+- Present summarized API-related statistics and findings.
 
 ##### Tools and services used
 
@@ -115,8 +119,11 @@ All pictures and names have been generated, and **do not represent** real people
 
 ##### Jobs to be done
 
-- Design APIs based on findings from user interviews.
+- Verify if an API follows a REST style standard across all available APIs.
+- Search for APIs similar to the one being designed or reviewed.
+- Understand the context around an API Design based on statistical data.
 - Incorporate industry best practices into API Design.
+- Justify the reasons behind API Design decisions based on statistical data.
 
 ##### Tools and services used
 
@@ -140,8 +147,12 @@ All pictures and names have been generated, and **do not represent** real people
 
 ##### Jobs to be done
 
-- Define API specifications based on feature requests.
-- Generate API mocks to be used for testing use cases with customers.
+- Make data-driven decisions to understand what API standards to support in a product.
+- Obtain knowledge about API-related trends.
+- Get information about specific features of API standards.
+- Understand under which scenarios APIs use specific features.
+- Know which industries use specific API standards, versions, and features.
+- Obtain answers to API-related questions asked in a human-friendly way.
 
 ##### Tools and services used
 
@@ -166,8 +177,12 @@ All pictures and names have been generated, and **do not represent** real people
 
 ##### Jobs to be done
 
-- Migrate APIs between infrastructure technologies.
-- Define how new APIs are built and deployed.
+- Ask questions related to certain features of APIs, e.g., pagination.
+- Understand the use of API patterns and security-related features.
+- Understand the context around the Design of an API.
+- Create learning material from existing API-related statistics.
+- Obtain usage information of existing APIs.
+- Obtain answers to API-related questions asked in a human-friendly way.
 
 ##### Tools and services used
 
