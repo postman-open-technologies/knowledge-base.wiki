@@ -95,6 +95,7 @@ All pictures and names have been generated, and **do not represent** real people
 - Enrich statistics by looking at particular API definitions.
 - Retrieve particular elements of several or a single OpenAPI document.
 - Present summarized API-related statistics and findings.
+- Understand how API-related statistical information evolves over time.
 
 ##### Tools and services used
 
@@ -153,6 +154,7 @@ All pictures and names have been generated, and **do not represent** real people
 - Understand under which scenarios APIs use specific features.
 - Know which industries use specific API standards, versions, and features.
 - Obtain answers to API-related questions asked in a human-friendly way.
+- Understand how API-related statistical information evolves over time.
 
 ##### Tools and services used
 
