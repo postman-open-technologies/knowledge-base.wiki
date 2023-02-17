@@ -199,3 +199,22 @@ All pictures and names have been generated, and **do not represent** real people
 - Reuse existing APIs.
 - Know what APIs exist in the organization.
 - Understand the context behind the creation of an API.
+
+## Definition
+
+### Architectural style
+
+The definition of the API architectural style is obtained by analyzing the support of the tools used by the personas.
+
+|               | REST (GET) | REST (POST) | GraphQL | gRPC | SOAP |
+| ------------- |:----------:|:-----------:|:-------:|:----:|:----:|
+| **MS Excel**      |     ✔︎      |     VBA     | add-on  |      |  ✔︎   |
+| **Google Sheets** |     ✔︎      |   add-on    | add-on  |      |      |
+| **R**             |     ✔︎      |     ✔︎       |   ✔︎     |  ✔︎   |  ✔︎   |
+| **Postman**       |     ✔︎      |     ✔︎       |   ✔︎     |  ✔︎   |      |
+| **JavaScript**    |     ✔︎      |     ✔︎       |   ✔︎     |  ✔︎   |  ✔︎   |
+| **Jira**          |   add-on   |   add-on    | add-on  |      |      |
+| **Aha**           |   Zapier   |   Zapier    |         |      |      |
+| **Web Browser**   |     ✔︎      |             |         |      |      |
+
+It is clear that the architectural style that better adapts to all the tools is REST (GET). REST (POST) and GraphQL can also be a choice if using the API directly from a Web Browser is not mandatory.
