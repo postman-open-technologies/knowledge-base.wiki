@@ -99,11 +99,12 @@ All pictures and names have been generated, and **do not represent** real people
 
 ##### Tools and services used
 
-- The [R](https://www.r-project.org/) programming language.
+- Spreadsheets, e.g., MS Excel or Google Sheets
+- The [R](https://www.r-project.org/) programming language
 - VS Code
-- Jira
+- Postman Visualizer using `d3js`
+- HTML and JavaScript to render the data
 - Google Slides
-- Zoom
 
 ##### Challenges
 
@@ -130,8 +131,7 @@ All pictures and names have been generated, and **do not represent** real people
 
 - VS Code
 - Postman
-- GitHub
-- Zoom
+- Confluence
 
 ##### Challenges
 
@@ -161,9 +161,9 @@ All pictures and names have been generated, and **do not represent** real people
 
 - Aha
 - Jira
-- Slack
 - Confluence
-- Zoom
+- Web browser
+- ChatGPT
 
 ##### Challenges
 
@@ -191,9 +191,8 @@ All pictures and names have been generated, and **do not represent** real people
 
 - Postman
 - ABACUS
-- Slack
 - Confluence
-- Zoom
+- ChatGPT
 
 ##### Challenges
 
