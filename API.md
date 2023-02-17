@@ -135,6 +135,7 @@ All pictures and names have been generated, and **do not represent** real people
 
 ##### Challenges
 
+- Understand the context behind the creation of an API.
 - Validate API Design solutions with potential users and stakeholders.
 - Identify API Design industry best practices.
 
@@ -197,4 +198,5 @@ All pictures and names have been generated, and **do not represent** real people
 ##### Challenges
 
 - Reuse existing APIs.
+- Know what APIs exist in the organization.
 - Understand the context behind the creation of an API.
