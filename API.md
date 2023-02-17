@@ -217,4 +217,4 @@ The definition of the API architectural style is obtained by analyzing the suppo
 | **Aha**           |   Zapier   |   Zapier    |         |      |      |
 | **Web Browser**   |     ✔︎      |             |         |      |      |
 
-It is clear that the architectural style that better adapts to all the tools is REST (GET). REST (POST) and GraphQL can also be a choice if using the API directly from a Web Browser is not mandatory.
+It's clear that the architectural style that better adapts to all the tools is REST (GET). REST (POST) and GraphQL can also be possible choices if using the API directly from a Web Browser is not mandatory.
