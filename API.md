@@ -97,7 +97,7 @@ All pictures and names have been generated, and **do not represent** real people
 - Present summarized API-related statistics and findings.
 - Understand how API-related statistical information evolves over time.
 
-#### Benefits
+##### Benefits
 
 - Obtaining quick access to vast amounts of API-related data.
 - Getting accurate, up-to-date, and reliable API-related information.
