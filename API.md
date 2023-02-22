@@ -97,6 +97,13 @@ All pictures and names have been generated, and **do not represent** real people
 - Present summarized API-related statistics and findings.
 - Understand how API-related statistical information evolves over time.
 
+#### Benefits
+
+- Obtaining quick access to vast amounts of API-related data.
+- Getting accurate, up-to-date, and reliable API-related information.
+- Comparing an API Design with the practice across verticals.
+- Retrieving reports of API-related statistics and insights.
+
 ##### Tools and services used
 
 - Spreadsheets, e.g., MS Excel or Google Sheets
