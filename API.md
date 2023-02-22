@@ -204,7 +204,7 @@ All pictures and names have been generated, and **do not represent** real people
 
 ### Architectural style
 
-The definition of the API architectural style is obtained by analyzing the support of the tools used by the personas.
+The definition of the API architectural style is obtained by analyzing the support of the tools used by the personas. The following matrix outlines how each of the identified tools supports different architectural styles with a **minimum of customization**. Situations that require a specific custom solution are identified.
 
 |                   | REST (GET) | REST (POST) | GraphQL | gRPC | SOAP |
 | ----------------- |:----------:|:-----------:|:-------:|:----:|:----:|
@@ -215,7 +215,7 @@ The definition of the API architectural style is obtained by analyzing the suppo
 | **JavaScript**    |     ✔︎     |     ✔︎      |   ✔︎    |  ✔︎  |  ✔︎  |
 | **Jira**          |   add-on   |   add-on    | add-on  |      |      |
 | **Aha**           |   Zapier   |   Zapier    |         |      |      |
-| **Web Browser**   |     ✔︎       |             |      GraphiQL   |      |      |
+| **Web Browser**   |     ✔︎       |        HTML forms     |      GraphiQL   |      |      |
 | **URL**   |     ✔︎     |             |     limited    |      |      |
 
-It's clear that the architectural style that better adapts to all the tools is REST (GET). GraphQL can also be a possible choice. However, sharing API requests via a URL has a length limitation.
+It's clear that the architectural style that better adapts to all the tools is REST (GET). GraphQL can also be a possible choice. However, sharing API requests via a URL has a length limitation. REST (POST) also seems like a good candidate. However, working with it on a Web Browser requires custom development.
