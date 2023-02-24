@@ -104,6 +104,14 @@ All pictures and names have been generated, and **do not represent** real people
 - Comparing an API Design with the practice across verticals.
 - Retrieving reports of API-related statistics and insights.
 
+##### Behaviors
+
+- Populate a spreadsheet with selected attributes of API-related data.
+- Share a report of API-related statistics.
+- Get the full definition of one or more APIs.
+- Get the similarities between two or more API definitions.
+- Obtain an API definition that is representative of a vertical.
+
 ##### Tools and services used
 
 - Spreadsheets, e.g., MS Excel or Google Sheets
@@ -141,6 +149,13 @@ All pictures and names have been generated, and **do not represent** real people
 - Retrieving reports of API-related statistics and insights.
 - Validating API Design options based on accurate data.
 
+##### Behaviors
+
+- Identify and extract API Design patterns.
+- Share a report of API-related statistics.
+- Get the similarities between two or more API definitions.
+- Obtain an API definition that is representative of a vertical.
+
 ##### Tools and services used
 
 - VS Code
@@ -177,6 +192,10 @@ All pictures and names have been generated, and **do not represent** real people
 - Retrieving reports of API-related statistics and insights.
 - Backing up product decisions with statistical API information.
 
+##### Behaviors
+
+- Share a report of API-related statistics.
+
 ##### Tools and services used
 
 - Aha
@@ -212,6 +231,12 @@ All pictures and names have been generated, and **do not represent** real people
 - Obtaining API feature information across all existing APIs.
 - Comparing an API Design with the practice across verticals.
 - Retrieving reports of API-related statistics and insights.
+
+##### Behaviors
+
+- Share a report of API-related statistics.
+- Get the similarities between two or more API definitions.
+- Obtain an API definition that is representative of a vertical.
 
 ##### Tools and services used
 
