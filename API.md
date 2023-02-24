@@ -331,3 +331,25 @@ It's clear that the architectural style that better adapts to all the tools is R
 
 - Retrieving reports of API-related statistics and insights.
 - Backing up product decisions with statistical API information.
+
+### Capabilities
+
+#### API Definition
+
+- Return the OpenAPI documents for a list of APIs
+- Return the OpenAPI document of a given API
+- Return a JSON path of an OpenAPI document of a given API
+- Calculate the similarities between two or more OpenAPI documents
+- Return an OpenAPI document that represents a list of existing APIs
+
+#### Statistic
+
+- Return a list of the available statistics
+- Return a global report of API-related statistical information
+- Return a report of API-related statistical information filtered by type of statistic
+- Return a report of API-related statistical information filtered by sector
+
+For each type of report:
+- Identify the date and time of the report
+- Return an HTML version of the report available on a canonical URL
+- Return a PDF version of the report
