@@ -139,6 +139,7 @@ All pictures and names have been generated, and **do not represent** real people
 - Comparing an API Design with the practice across verticals.
 - Obtaining reusable API Design patterns.
 - Retrieving reports of API-related statistics and insights.
+- Validating API Design options based on accurate data.
 
 ##### Tools and services used
 
@@ -170,6 +171,12 @@ All pictures and names have been generated, and **do not represent** real people
 - Obtain answers to API-related questions asked in a human-friendly way.
 - Understand how API-related statistical information evolves over time.
 
+##### Benefits
+
+- Obtaining API feature and version usage trends across verticals.
+- Retrieving reports of API-related statistics and insights.
+- Backing up product decisions with statistical API information.
+
 ##### Tools and services used
 
 - Aha
@@ -199,6 +206,12 @@ All pictures and names have been generated, and **do not represent** real people
 - Create learning material from existing API-related statistics.
 - Obtain usage information of existing APIs.
 - Obtain answers to API-related questions asked in a human-friendly way.
+
+##### Benefits
+
+- Obtaining API feature information across all existing APIs.
+- Comparing an API Design with the practice across verticals.
+- Retrieving reports of API-related statistics and insights.
 
 ##### Tools and services used
 
