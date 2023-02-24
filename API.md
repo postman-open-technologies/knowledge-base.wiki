@@ -134,6 +134,12 @@ All pictures and names have been generated, and **do not represent** real people
 - Incorporate industry best practices into API Design.
 - Justify the reasons behind API Design decisions based on statistical data.
 
+##### Benefits
+
+- Comparing an API Design with the practice across verticals.
+- Obtaining reusable API Design patterns.
+- Retrieving reports of API-related statistics and insights.
+
 ##### Tools and services used
 
 - VS Code
