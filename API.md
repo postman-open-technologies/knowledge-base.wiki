@@ -270,3 +270,64 @@ The definition of the API architectural style is obtained by analyzing the suppo
 | **URL**   |     ✔︎     |             |     limited    |      |      |
 
 It's clear that the architectural style that better adapts to all the tools is REST (GET). GraphQL can also be a possible choice. However, sharing API requests via a URL has a length limitation. REST (POST) also seems like a good candidate. However, working with it on a Web Browser requires custom development.
+
+### Resources
+
+#### API Definition
+
+##### Personas
+
+- Researcher
+- API Designer
+- Technical Architect
+
+##### Behaviors
+
+- Get the full definition of one or more APIs.
+- Get the similarities between two or more API definitions.
+- Obtain an API definition that is representative of a vertical.
+
+##### JTBD
+
+- Find similarities between API Designs.
+- Enrich statistics by looking at particular API definitions.
+- Retrieve particular elements of several or a single OpenAPI document.
+- Verify if an API follows a REST style standard across all available APIs.
+- Search for APIs similar to the one being designed or reviewed.
+- Understand the context around the Design of an API.
+
+##### Benefits
+
+- Getting accurate, up-to-date, and reliable API-related information.
+- Comparing an API Design with the practice across verticals.
+
+#### Statistic
+
+##### Personas
+
+- Researcher
+- API Designer
+- Product Manager
+- Technical Architect
+
+##### Behaviors
+
+- Share a report of API-related statistics.
+
+##### JTBD
+
+- Present summarized API-related statistics and findings.
+- Understand how API-related statistical information evolves over time.
+- Understand the context around an API Design based on statistical data.
+- Incorporate industry best practices into API Design.
+- Justify the reasons behind API Design decisions based on statistical data.
+- Make data-driven decisions to understand what API standards to support in a product.
+- Obtain knowledge about API-related trends.
+- Understand how API-related statistical information evolves over time.
+- Understand the use of API patterns and security-related features.
+- Create learning material from existing API-related statistics.
+
+##### Benefits
+
+- Retrieving reports of API-related statistics and insights.
+- Backing up product decisions with statistical API information.
