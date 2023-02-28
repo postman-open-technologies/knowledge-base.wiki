@@ -334,13 +334,7 @@ It's clear that the architectural style that better adapts to all the tools is R
 
 ### Capabilities
 
-#### API Definition
-
-- Return the OpenAPI documents for a list of APIs
-- Return the OpenAPI document of a given API
-- Return a JSON path of an OpenAPI document of a given API
-- Calculate the similarities between two or more OpenAPI documents
-- Return an OpenAPI document that represents a list of existing APIs
+This section describes the capabilities for each one of the endpoints.
 
 #### Statistic
 
@@ -353,3 +347,11 @@ For each type of report:
 - Identify the date and time of the report
 - Return an HTML version of the report available on a canonical URL
 - Return a PDF version of the report
+
+#### API Definition
+
+- Return the OpenAPI documents for a list of APIs
+- Return the OpenAPI document of a given API
+- Return a JSON path of an OpenAPI document of a given API
+- Calculate the similarities between two or more OpenAPI documents
+- Return an OpenAPI document that represents a list of existing APIs
