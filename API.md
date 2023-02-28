@@ -336,6 +336,14 @@ It's clear that the architectural style that better adapts to all the tools is R
 
 This section describes the capabilities for each one of the endpoints.
 
+#### API Definition
+
+- Return the OpenAPI documents for a list of APIs
+- Return the OpenAPI document of a given API
+- Return a JSON path of an OpenAPI document of a given API
+- Calculate the similarities between two or more OpenAPI documents
+- Return an OpenAPI document that represents a list of existing APIs
+
 #### Statistic
 
 - Return a list of the available statistics
@@ -348,10 +356,70 @@ For each type of report:
 - Return an HTML version of the report available on a canonical URL
 - Return a PDF version of the report
 
-#### API Definition
+### Operations
 
-- Return the OpenAPI documents for a list of APIs
-- Return the OpenAPI document of a given API
-- Return a JSON path of an OpenAPI document of a given API
-- Calculate the similarities between two or more OpenAPI documents
-- Return an OpenAPI document that represents a list of existing APIs
+
+- **Capability**: Return a list of the available types of statistical reports
+- **Path**: `/reports`
+- **Method**: `GET`
+- **Example parameters and body**: None
+- **Example return body**:
+```json
+[
+  {
+    "name": "Unassigned HTTP status code",
+    "type": "postman:SpectralRule:http-status-codes:unassigned:v1"
+  },
+  {
+    "name": "Unused or obsolete HTTP status code",
+    "type": "postman:SpectralRule:http-status-codes:unused:v1"
+  }
+]
+```
+
+- **Capability**: Return a global report of API-related statistical information
+- **Path**: `/statistics`
+- **Method**: `GET`
+- **Example parameters and body**:
+	- `sector`
+		- HTTP query parameter
+		- The sector to filter the APIs by
+- **Example return body**:
+```json
+[
+  {
+    "name": "APIs using unassigned HTTP status codes",
+    "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
+    "creationDateTime": "2023-02-28T15:41:16+00:00",
+    "data":
+    {
+      "total": 22756,
+      "count": 36
+    }
+  }
+]
+```
+
+- **Capability**: Return a statistical report filtered by type
+- **Path**: `/statistics/{type}`
+- **Method**: `GET`
+- **Example parameters and body**:
+	- `type`
+		- Path parameter
+		- The type of statistical report to retrieve
+	-  `sector`
+		- HTTP query parameter
+		- The sector to filter the APIs by
+- **Example return body**:
+```json
+{
+  "name": "APIs using unassigned HTTP status codes",
+  "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
+  "creationDateTime": "2023-02-28T15:41:16+00:00",
+  "data":
+  {
+    "total": 22756,
+    "count": 36
+  }
+}
+```
