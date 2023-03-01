@@ -29,7 +29,7 @@ The metadata section of the response should document the initial query, describe
 
 At this point in time, the data is primarily rectangular in nature, so the data section is expected to be a collection of records. These can be used to produce tables in various ways. 
 
-Besides our proprietary response, CSV on the web could be used as a available output. Providing output formats compatible with popular rendering platforms such as Plotly, Google Charts, and AMCharts might also be beneficial for rapid visualizations. Download options should also be available.
+Besides our proprietary response, W3C CSV on the web could be used as an available output. Providing output formats compatible with popular rendering platforms such as Plotly, Google Charts, and AMCharts might also be beneficial for rapid visualizations. Download options should also be available.
 
 An example of such an approach can be seen in MTNA's [Rich Data Services](https://www.richdataservices.com/) platform. See the [developer's documentation](https://www.richdataservices.com/developers) for further information. 
 Here is a [sample tabulation query](https://public.richdataservices.com/rds/tabengine/tabulation/us/pew_spring_2018/custom-tables;showTotals=true,true,true,true;sortRows=NATURAL,ASC;sortCols=NATURAL,ASC;filterEmpty=true;percent=NONE?cols=country_satis&rows=COUNTRY&measure=COUNT:COUNT(*)) and the underlying [API response](https://public.richdataservices.com/rds/api/query/us/pew_spring_2018/tabulate?dims=COUNTRY,country_satis&measure=COUNT%3ACOUNT(*)&inject=true&metadata=true&orderBy=COUNTRY%20ASC%2Ccountry_satis%20ASC&totals=true).
