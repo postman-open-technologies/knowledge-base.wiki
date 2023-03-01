@@ -1,3 +1,5 @@
+_The content of this page can be discussed at https://github.com/postman-open-technologies/knowledge-base/discussions/40_
+
 The knowledge API responses can be organized as follows:
 - statistical queries: aggregated counts and percentages based on various dimensions and filters parameters
 - resource queries: returning raw data on collected resources, such as JSON files (or a subset of), attachments (validation/spectral reports)
