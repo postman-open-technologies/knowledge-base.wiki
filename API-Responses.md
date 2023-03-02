@@ -19,7 +19,7 @@ The response content should as much as possible be aligned with standards and be
 - schema.org [Dataset](https://schema.org/Dataset) and [related resources](https://schema.org/docs/data-and-datasets.html)
 - [CSV on the web](https://www.w3.org/2013/csvw/wiki/Main_Page)
 
-Date/time-related property values must be based on the [ISO-3601](https://en.wikipedia.org/wiki/ISO_8601) standard.
+Date/time-related property values must be based on the [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601) standard.
 
 # Statistics Query
 
