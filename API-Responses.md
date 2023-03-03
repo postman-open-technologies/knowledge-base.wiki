@@ -13,11 +13,12 @@ The structure and content of the responses will vary depending on the category o
 ```
 
 The response content should as much as possible be aligned with standards and best practices (rather than create something from scratch). Specifications to take under consideration include:
+- [Data on the Web Best Practices](https://www.w3.org/TR/dwbp/)
+- [CSV on the web](https://www.w3.org/2013/csvw/wiki/Main_Page)
 - [Data Catalog Vocabulary (DCAT)](https://www.w3.org/TR/vocab-dcat-3/)
 - [Data Documentation Initiative (DDI)](https://www.ddialliance.org)
 - [Statistical Data and Metadata Exchange Standard (SDMX)](https://sdmx.org)
 - schema.org [Dataset](https://schema.org/Dataset) and [related resources](https://schema.org/docs/data-and-datasets.html)
-- [CSV on the web](https://www.w3.org/2013/csvw/wiki/Main_Page)
 
 Date/time-related property values must be based on the [ISO-8601](https://en.wikipedia.org/wiki/ISO_8601) standard.
 
