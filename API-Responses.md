@@ -14,6 +14,7 @@ The structure and content of the responses will vary depending on the category o
 
 The response content should as much as possible be aligned with standards and best practices (rather than create something from scratch). Specifications to take under consideration include:
 - [Data on the Web Best Practices](https://www.w3.org/TR/dwbp/)
+- [Model for Tabular Data and Metadata on the Web](https://www.w3.org/TR/tabular-data-model/)
 - [CSV on the web](https://www.w3.org/2013/csvw/wiki/Main_Page)
 - [Data Catalog Vocabulary (DCAT)](https://www.w3.org/TR/vocab-dcat-3/)
 - [Data Documentation Initiative (DDI)](https://www.ddialliance.org)
