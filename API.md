@@ -386,18 +386,39 @@ For each type of report:
 		- The sector to filter the APIs by
 - **Example return body**:
 ```json
-[
-  {
-    "name": "APIs using unassigned HTTP status codes",
-    "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
-    "creationDateTime": "2023-02-28T15:41:16+00:00",
-    "data":
+{
+  "info": {
+    "name": "Global API Knowledge Base statistical report",
+    "type": "postman:knowledge-base:global",
+    "creationDateTime": "2023-03-07T12:17:29+01:00"
+  },
+  "data":
+  [
     {
-      "total": 22756,
-      "count": 36
-    }
-  }
-]
+      "info": {
+          "name": "APIs using unassigned HTTP status codes",
+          "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
+          "creationDateTime": "2023-02-28T15:41:16+00:00"
+        },
+        "data": {
+          "total": 22756,
+          "count": 36
+        }
+      },
+    {
+      "info": {
+          "name": "APIs specifying license information",
+          "type": "info-license",
+          "creationDateTime": "2023-03-07T12:16:08+01:00"
+        },
+        "data": {
+          "total": 22756,
+          "count": 7428
+        }
+      }
+ 
+    ]
+}
 ```
 
 - **Capability**: Return a statistical report filtered by type
@@ -413,9 +434,11 @@ For each type of report:
 - **Example return body**:
 ```json
 {
-  "name": "APIs using unassigned HTTP status codes",
-  "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
-  "creationDateTime": "2023-02-28T15:41:16+00:00",
+  "info": {
+    "name": "APIs using unassigned HTTP status codes",
+    "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
+    "creationDateTime": "2023-02-28T15:41:16+00:00"
+  },
   "data":
   {
     "total": 22756,
