@@ -444,3 +444,108 @@ For each type of report:
   }
 }
 ```
+
+## Validation
+
+The validation of the designed API capabilities was done with all the internal stakeholders. We have decided to implement the Statistics capability, postponing the implementation of the API Definition capability. Since the stakeholders are interested in obtaining statistical reports for now, investing resources in implementing the "API Definition" capability doesn't make sense.
+
+So, the focus was on validating the response format of the Statistics capability.
+
+### High-level validation
+
+A high-level validation was performed involving the internal stakeholders. The goal was to learn from the stakeholders what response formats could be appropriate for the Statistic capability, reach a consensus, and define a response format. The decisions were based on the following assumptions:
+
+- Existing options for response formats are specific and generic.
+- At this point, we aim to have a prototype of the API running.
+- There are generic formats dedicated to statistical data, such as SDMX and JSONstat.
+- Implementing and using a generic format takes longer than using a specific format.
+- Most of our potential user base is not versed in statistical formats.
+- The statistical data is produced from the results of Spectral rules.
+
+The decision is to implement a specific format such as the one described in the example responses of the Statistic capability. Such a format is easy to define, document, understand, and use.
+
+### Low-level validation
+
+The formats that were validated are the ones illustrated by the examples of the `GET /statistics` and `GET /statistics/{type}` operations. The response of `GET /statistics` includes a list of statistical reports described in the `GET /statistics/{type}` response. Let's review what a single statistical report would look like with an example:
+
+```json
+{
+  "info": {
+    "name": "APIs using unassigned HTTP status codes",
+    "type": "postman:SpectralRule:http-status-codes:unassigned:v1",
+    "creationDateTime": "2023-02-28T15:41:16+00:00"
+  },
+  "data":
+  {
+    "total": 22756,
+    "count": 36
+  }
+}
+```
+
+There's an `info` section describing the type of information and a `data` section returning the statistical information. This response format was well accepted by the stakeholders. Each statistical result comprises a `total` property that represents the total number of APIs analyzed and a `count` property that represents the number of APIs that passed the Spectral rule. For example, for a Spectral rule that checks if an API uses unassigned HTTP status codes, the `count` attribute returns the number of APIs that use unassigned HTTP status codes.
+
+This response format can be consumed without complexity from the tools the user personas identified earlier in the Design process. Let's see how potential users would consume an individual statistical report:
+
+- Using `curl` and a `jq` from the command line:
+```
+curl -s <BASE_URL>/statistics/postman:SpectralRule:http-status-codes:unassigned:v1 | jq '(.data.count / .data.total) * 100'`
+```
+
+- Using R (Markdown):
+````R
+```{r, echo=FALSE}
+
+library(jsonlite)
+
+report <- fromJSON("<BASE_URL>/statistics/postman:SpectralRule:http-status-codes:unassigned:v1")
+
+percent <- round(report$data$count / report$data$total * 100, 2)
+```
+
+# `r report$info$name`  
+
+**Generated on `r report$info$creationDateTime`**
+
+`r percent`%
+````
+- Using Postman:
+```javascript
+if (pm.response.code == 200) {
+  const response = pm.response.json();
+  const template = `
+  <h1>{{info.name}}</h1>
+  <p>Generated on {{info.creationDateTime}}.</p>
+  <table style="padding:5px">
+    <tr>
+      <td style="padding:15px;text-align:right">{{data.percent}}%</td>
+    </tr>
+  </table>
+  `;
+  response.info.creationDateTime = new Date(response.info.creationDateTime).toString();
+  response.data.percent = ((response.data.count / response.data.total) * 100).toFixed(2);
+  pm.visualizer.set(template, response);
+}  
+```
+- Using Google Sheets (with [`importJSON`](https://gist.github.com/paulgambill/cacd19da95a1421d3164)):
+```
+=ImportJSON("<BASE_URL>/statistics/postman:SpectralRule:http-status-codes:unassigned:v1")
+```
+- Using JavaScript:
+```javascript
+const requestOptions = {
+  method: 'GET',
+  redirect: 'follow'
+};
+
+fetch("<BASE_URL>/statistics/postman:SpectralRule:http-status-codes:unassigned:v1", requestOptions)
+  .then(response => response.json())
+  .then(result => {
+    console.log(result.info.name);
+    const percent = (result.data.count / result.data.total * 100).toFixed(2);
+    console.log(`${percent}%`);
+  })
+  .catch(error => console.log('error', error));
+```
+
+The same approach applies to the response of the `GET /statistics` operation, which returns a list of statistical reports. It's fair to say from the exercise above that the response format is adequate for most of the tools mentioned before. One thing to note, however, is that we'll have to offer the possibility of consuming the report in HTML, PDF, and possibly CSV formats. The possibility of consuming the report in a pre-rendered fashion makes it even easier for anyone to share statistical information.
