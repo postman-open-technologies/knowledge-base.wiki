@@ -5,16 +5,16 @@ To achieve this, we have designed a file system with strict naming and content m
 The knowledge base repository is organized as follows, using OAS as an illustrative example.
 
 ```
-kb/ --> the knowlegde base file system root
+kb/ --> the knowledge base file system root
 ├─ _ingestion/ --> area where harvested files are dropped
-|  ├─ kin/ --> the collection of file harvested by Kin
-|  |  ├─ foo.json --> harvested foo.json API specificaton
+|  ├─ kin/ --> the collection of files harvested by Kin
+|  |  ├─ foo.json --> harvested foo.json API specification
 |  |  ├─ foo.meta.json --> ingestion metadata about foo.json
 |  |  ├─ ...
-├─ oas/ --> The Open API Specificion knowledge base
-|  ├─ repository/ --> knowlegde based contaent
-|  |  ├─ kin/ --> the valid and curated files from kin package as a resource
-|  |  |  ├─ foo.json/ --> the directory holds the knowlde on the foo.json specification
+├─ oas/ --> The Open API Specification knowledge base
+|  ├─ repository/ --> knowledge based content
+|  |  ├─ kin/ --> The valid and curated files from kin package as a resource
+|  |  |  ├─ foo.json/ --> The directory holds the knowledge on the foo.json specification
 |  |  |  |  ├─ data.json --> the resource
 |  |  |  |  ├─ meta.json --> the resource metadata
 |  |  |  |  ├─ oas.validation.json --> output from OAS validation (empty if no error)
