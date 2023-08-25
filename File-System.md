@@ -6,12 +6,12 @@ The knowledge base repository is organized as follows, using OAS as an illustrat
 
 ```
 kb/ --> the knowlegde base file system root
+├─ _ingestion/ --> area where harvested files are dropped
+|  ├─ kin/ --> the collection of file harvested by Kin
+|  |  ├─ foo.json --> harvested foo.json API specificaton
+|  |  ├─ foo.meta.json --> ingestion metadata about foo.json
+|  |  ├─ ...
 ├─ oas/ --> The Open API Specificion knowledge base
-|  ├─ ingestion/ --> area where harvested files are dropped
-|  |  ├─ kin/ --> the collection of file harvested by Kin
-|  |  |  ├─ foo.json --> harvested foo.json API specificaton
-|  |  |  ├─ foo.meta.json --> ingestion metadata about foo.json
-|  |  |  ├─ ...
 |  ├─ repository/ --> knowlegde based contaent
 |  |  ├─ kin/ --> the valid and curated files from kin package as a resource
 |  |  |  ├─ foo.json/ --> the directory holds the knowlde on the foo.json specification
@@ -20,7 +20,7 @@ kb/ --> the knowlegde base file system root
 |  |  |  |  ├─ oas.validation.json --> output from OAS validation (empty if no error)
 |  |  |  |  ├─ OpenAPI3.class --> empty file that informs on the object class
 |  |  |  |  ├─ meta.json --> the resource metadata
-├─ foo/ --> Other knowledge base (e.g. GraphQL, spcctral, AsyncAPI, ...)
+├─ foo/ --> Other knowledge base (e.g. GraphQL, spectral, AsyncAPI, ...)
 ├─ ...
 ```
 
